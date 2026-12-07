@@ -1,0 +1,43 @@
+[Unit]
+Description=CISOTK MDR agent (reads the log files you chose and sends them to CISOTK)
+Documentation=file:///opt/cisotk-mdr/README.md
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+Type=simple
+User=cisotk-mdr
+Group=cisotk-mdr
+ExecStart=/usr/local/bin/cisotk-mdr -config /etc/cisotk-mdr/agent.conf
+Restart=always
+RestartSec=10
+
+# Read-only by design: the agent can read files but change nothing on this machine,
+# except its own state folder. It gets no extra privileges and opens no port.
+NoNewPrivileges=yes
+CapabilityBoundingSet=
+AmbientCapabilities=
+ProtectSystem=strict
+ProtectHome=read-only
+ReadWritePaths=/var/lib/cisotk-mdr
+StateDirectory=cisotk-mdr
+PrivateTmp=yes
+PrivateDevices=yes
+ProtectKernelTunables=yes
+ProtectKernelModules=yes
+ProtectKernelLogs=yes
+ProtectControlGroups=yes
+ProtectClock=yes
+ProtectHostname=yes
+RestrictNamespaces=yes
+RestrictRealtime=yes
+RestrictSUIDSGID=yes
+LockPersonality=yes
+MemoryDenyWriteExecute=yes
+SystemCallArchitectures=native
+RestrictAddressFamilies=AF_INET AF_INET6 AF_UNIX
+MemoryMax=256M
+CPUQuota=25%
+
+[Install]
+WantedBy=multi-user.target

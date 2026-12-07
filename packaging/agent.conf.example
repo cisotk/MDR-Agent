@@ -1,0 +1,14 @@
+# CISOTK MDR agent settings. Only root can change this file.
+
+# Where the agent sends log lines (HTTPS only).
+api_url = https://api.ciso-toolkit.com
+
+# This server's agent token, from CISOTK › Infrastructure Security › MDR.
+token = mdr_REPLACE_ME
+
+# The only folders the agent may ever read, comma separated. Even if a path
+# is added in CISOTK, the agent refuses anything outside these folders.
+allow = /var/log
+
+# The first time a file is added, also check this much of its recent end (KB).
+backfill_kb = 512
