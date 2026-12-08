@@ -1,0 +1,127 @@
+CISO Toolkit MDR Agent License
+
+Copyright (c) 2026 CISOTK. All rights reserved.
+"CISO Toolkit", "CISOTK", "CISO Toolkit S.A.S.", and "CISOTK S.A.S" refer to the software's
+owner and its affiliates, officers, employees, contractors, and agents
+(collectively, the "Licensor").
+
+This license governs use of the CISO Toolkit MDR Agent and its source code,
+binaries, scripts, configuration, and documentation (the "Software"). By
+downloading, installing, copying, building, running, or otherwise using the
+Software, you (the "User") agree to all of the terms below. If you do not
+agree, do not download, install, or use the Software.
+
+1. GRANT OF LICENSE
+   Subject to the terms and conditions of this license, the Licensor grants
+   the User a worldwide, royalty-free, non-exclusive license to use, copy,
+   modify, and distribute the Software, in source or binary form, for the
+   User's own lawful purposes.
+
+2. CONDITIONS
+   a. This entire license, including the copyright notice above and the
+      disclaimers and limitations below, must be included in all copies or
+      substantial portions of the Software, and in any derivative works.
+   b. The User must not remove, alter, or obscure any copyright, license, or
+      attribution notices contained in the Software.
+   c. The User must not use the names, trademarks, service marks, or logos of
+      the Licensor to endorse or promote products derived from the Software
+      without prior written permission.
+
+3. PERMITTED USE AND USER RESPONSIBILITY
+   The Software is a tool that reads log files that the operator explicitly
+   configures it to read and transmits their contents to a destination the
+   operator configures. The User is solely responsible for:
+   a. deciding whether the Software is appropriate for the User's systems and
+      environment;
+   b. obtaining all authorizations required to install and run the Software on,
+      and to read and transmit data from, any system on which the User deploys
+      it, including authorization from the system's owner;
+   c. configuring, operating, monitoring, securing, and maintaining the
+      Software, including which files and paths it is permitted to read and
+      where data is sent;
+   d. complying with all applicable laws and regulations, including those
+      governing privacy, data protection, interception, monitoring, and the
+      export of software and data; and
+   e. testing the Software in a non-production environment before relying on it.
+
+4. NO WARRANTY
+   THE SOFTWARE IS PROVIDED "AS IS" AND "AS AVAILABLE", WITHOUT WARRANTY OF ANY
+   KIND, EXPRESS, IMPLIED, OR STATUTORY, INCLUDING BUT NOT LIMITED TO THE
+   IMPLIED WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE,
+   TITLE, ACCURACY, QUIET ENJOYMENT, AND NON-INFRINGEMENT. THE LICENSOR DOES
+   NOT WARRANT THAT THE SOFTWARE WILL BE UNINTERRUPTED, TIMELY, SECURE,
+   ERROR-FREE, OR FREE OF HARMFUL COMPONENTS, OR THAT ANY DEFECTS WILL BE
+   CORRECTED. THE USER ASSUMES THE ENTIRE RISK AS TO THE QUALITY, PERFORMANCE,
+   AND RESULTS OBTAINED FROM THE USE OF THE SOFTWARE.
+
+5. LIMITATION OF LIABILITY
+   TO THE MAXIMUM EXTENT PERMITTED BY APPLICABLE LAW, IN NO EVENT SHALL THE
+   LICENSOR BE LIABLE TO THE USER OR TO ANY THIRD PARTY FOR ANY DIRECT,
+   INDIRECT, INCIDENTAL, SPECIAL, EXEMPLARY, PUNITIVE, OR CONSEQUENTIAL DAMAGES
+   OF ANY KIND, OR FOR ANY LOSS OF OR DAMAGE TO SYSTEMS, HARDWARE, SOFTWARE,
+   DATA, FILES, PROFITS, REVENUE, GOODWILL, BUSINESS, OR REPUTATION, OR FOR
+   BUSINESS INTERRUPTION OR THE COST OF SUBSTITUTE GOODS OR SERVICES, ARISING
+   OUT OF OR IN ANY WAY RELATED TO THE SOFTWARE OR THIS LICENSE, HOWEVER CAUSED
+   AND ON ANY THEORY OF LIABILITY, WHETHER IN CONTRACT, STRICT LIABILITY, TORT
+   (INCLUDING NEGLIGENCE), OR OTHERWISE, EVEN IF THE LICENSOR HAS BEEN ADVISED
+   OF THE POSSIBILITY OF SUCH DAMAGES AND EVEN IF A REMEDY FAILS OF ITS
+   ESSENTIAL PURPOSE.
+
+   TO THE MAXIMUM EXTENT PERMITTED BY APPLICABLE LAW, THE LICENSOR'S TOTAL
+   AGGREGATE LIABILITY ARISING OUT OF OR RELATED TO THE SOFTWARE OR THIS
+   LICENSE SHALL NOT EXCEED THE GREATER OF (a) THE AMOUNT THE USER PAID, IF
+   ANY, SPECIFICALLY FOR THE SOFTWARE UNDER THIS LICENSE, OR (b) ZERO UNITED
+   STATES DOLLARS (USD $0.00).
+
+6. ASSUMPTION OF RISK
+   The User acknowledges that software that reads files from, runs on, and
+   transmits data from computer systems carries inherent risks, and that the
+   User, not the Licensor, is in control of how and where the Software is
+   deployed and configured. The User knowingly and voluntarily assumes all
+   risk arising from the User's use of the Software.
+
+7. INDEMNIFICATION
+   To the maximum extent permitted by applicable law, the User shall defend,
+   indemnify, and hold harmless the Licensor from and against any and all
+   claims, demands, actions, investigations, liabilities, damages, losses,
+   fines, penalties, costs, and expenses (including reasonable attorneys' fees)
+   brought by or arising from any third party and relating to or arising out
+   of: (a) the User's use, configuration, deployment, modification, or
+   distribution of the Software; (b) the User's violation of this license; or
+   (c) the User's violation of any law or of the rights of any third party,
+   including any system owner or data subject.
+
+8. NO SUPPORT OR MAINTENANCE
+   The Licensor has no obligation under this license to provide support,
+   maintenance, updates, upgrades, or modifications for the Software.
+
+9. THIRD-PARTY AND OPEN-SOURCE COMPONENTS
+   Any third-party or open-source components distributed with or used by the
+   Software remain subject to their own licenses, and nothing in this license
+   limits any rights or obligations under those licenses.
+
+10. TERMINATION
+    This license and the rights granted under it terminate automatically if
+    the User breaches any of its terms. Upon termination, the User must cease
+    all use of the Software and destroy all copies in the User's possession or
+    control. Sections 3 through 7 and 9 through 12 survive termination.
+
+11. SEVERABILITY
+    If any provision of this license is held to be unenforceable or invalid,
+    that provision shall be enforced to the maximum extent permissible, and the
+    remaining provisions shall remain in full force and effect. The warranty
+    disclaimer and limitation of liability shall be given the maximum effect
+    permitted by applicable law even if any other term is held unenforceable.
+
+12. GOVERNING LAW
+    This license shall be governed by and construed in accordance with the laws
+    of France, without regard to its conflict-of-laws rules. Subject to any
+    mandatory provision of applicable law, the competent courts of Paris, France
+    shall have exclusive jurisdiction over any dispute arising out of or
+    relating to this license. Nothing in this license excludes or limits any
+    liability that cannot be excluded or limited under applicable French law,
+    including liability for gross negligence (faute lourde) or willful
+    misconduct (faute dolosive); in such cases liability is limited to the
+    maximum extent permitted by law.
+
+THE SOFTWARE IS PROVIDED WITHOUT WARRANTY OF ANY KIND. USE IT AT YOUR OWN RISK.
