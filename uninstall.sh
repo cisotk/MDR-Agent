@@ -6,5 +6,5 @@ systemctl disable --now cisotk-mdr >/dev/null 2>&1 || true
 rm -f /etc/systemd/system/cisotk-mdr.service /usr/local/bin/cisotk-mdr
 systemctl daemon-reload
 rm -rf /etc/cisotk-mdr /var/lib/cisotk-mdr /opt/cisotk-mdr
-id cisotk-mdr >/dev/null 2>&1 && userdel cisotk-mdr || true
+if id cisotk-mdr >/dev/null 2>&1; then userdel cisotk-mdr || true; fi
 echo "The CISOTK MDR agent is removed. Remove the server in CISOTK › MDR too, so its token stops working."
